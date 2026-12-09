@@ -1,8 +1,8 @@
 # Hospital-Management-System
 
-# Reg No:212225220004
-# Name:AJAIRAJ J
-# Date:25/11/2026
+# Reg No: 212225040137  
+# Name: JACOB ANTONY M
+# Date: 25/11/2026
 
 
 # AIM:
